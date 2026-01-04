@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 5</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .feedback-form {
+            width: 400px;
+            margin: 30px auto;
+            text-align: center;
+        }
+
+        .feedback-form h2 {
+            color: #1e90ff;
+            margin-bottom: 20px;
+        }
+
+        .feedback-form label {
+            display: block;
+            text-align: left;
+            margin: 10px 0 5px;
+        }
+
+        .feedback-form input,
+        .feedback-form textarea {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #1e90ff;
+            box-sizing: border-box;
+        }
+
+        .feedback-form textarea {
+            height: 100px;
+        }
+
+        .feedback-form button {
+            margin-top: 15px;
+            padding: 8px 15px;
+            background-color: #00bfff;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .feedback-form button:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+
+    <form class="feedback-form">
+        <h2>Ý Kiến Phản Hồi tới Nha Sỹ</h2>
+
+        <label>Họ và tên:</label>
+        <input type="text" placeholder="Nhập họ và tên">
+
+        <label>Email:</label>
+        <input type="email" placeholder="Nhập email của bạn">
+
+        <label>Phản hồi của bạn:</label>
+        <textarea placeholder="Nhập ý kiến của bạn..."></textarea>
+
+        <button type="submit">Gửi ý kiến</button>
+    </form>
+
+</body>
+</html>
